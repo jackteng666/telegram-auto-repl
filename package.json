@@ -1,0 +1,29 @@
+{
+  "name": "telegram-auto-reply",
+  "version": "1.0.0",
+  "description": "Telegram group message analyzer and auto-reply bot",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "lint": "eslint src --ext .ts",
+    "format": "prettier --write \"src/**/*.ts\""
+  },
+  "keywords": ["telegram", "gramjs", "bot", "auto-reply"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "telegram": "^2.22.2",
+    "dotenv": "^16.4.5",
+    "input": "^1.0.1",
+    "better-sqlite3": "^9.4.3"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.9",
+    "@types/node": "^20.11.19",
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.1",
+    "prettier": "^3.2.5"
+  }
+}
